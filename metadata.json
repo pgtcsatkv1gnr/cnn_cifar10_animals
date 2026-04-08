@@ -1,0 +1,5 @@
+{
+  "name": "CIFAR-10 Animal Classifier Lab",
+  "description": "A technical laboratory for implementing and visualizing Convolutional Neural Networks on animal classes from the CIFAR-10 dataset.",
+  "requestFramePermissions": []
+}
